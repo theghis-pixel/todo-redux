@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #0f2027 0%, #2c5364 100%);
+  min-height: 100vh;
+  color: #fff;
+}
+
+.app {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 30px 15px 60px;
+}
+
+.app-title {
+  text-align: center;
+  font-weight: 900;
+  color: #7CFFB2;
+  margin-bottom: 25px;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+
+.task-check {
+  width: 1.3rem;
+  height: 1.3rem;
+  flex-shrink: 0;
+}
+
+.task-text {
+  flex: 1;
+  word-break: break-word;
+}
+
+.task-text.done {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+
+.empty {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #cfe8ff;
+  margin-top: 30px;
+}
